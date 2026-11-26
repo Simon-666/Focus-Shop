@@ -27,59 +27,6 @@ const categories = [
 
 const products = [
     {
-        "id": 1790878732474,
-        "title": "Keychron b6 pro keyboard كيبورد جودة عالية للماك ",
-        "price": "45000",
-        "currency": "د.ع",
-        "category": "pc",
-        "quantity": 0,
-        "isSoldOut": true,
-        "image": "https://www.keychron.com/cdn/shop/files/B6-Pro-Iconic-Features.jpg?v=1761279632&width=1000",
-        "description": "لوحة المفاتيح Keychron B6 Pro هي كيبورد لاسلكي فائق النحافة وكامل الحجم مصمم خصيصاً للإنتاجية والعمل المكتبي الهادئ.\nالمواصفات الرئيسية\n• الحجم والتصميم: كامل الحجم (100% مع لوحة أرقام Numpad)، بتخطيط يضم 109 مفتاحاً، وبتصميم فائق النحافة.\n• خيارات الاتصال: يدعم 3 طرق للاتصال (لاسلكي 2.4 جيجاهرتز، بلوتوث 5.2، وسلكي عبر كابل USB Type-C).\n• معدل الاستطلاع (Polling Rate): يصل إلى 1000 هرتز في وضع 2.4GHz والوضع السلكي، و100 هرتز في وضع البلوتوث.\n• عمر البطارية: بطارية بسعة 800 أمبير/ساعة توفر ما يصل إلى 1200 ساعة من الاستخدام المتواصل، مع منفذ شحن USB-C.\n• التوافق والبرمجيات: متوافق بسلاسة مع أنظمة تشغيل Windows و macOS و iOS، ويدعم التخصيص وإعادة تعيين المفاتيح عبر تطبيق الويب [Keychron Launcher] دون الحاجة لتثبيت برامج دائمية.\n• نوع المفاتيح: مفاتيح مقصية (Scissor switches) هادئة ومريحة للكتابة الطويلة.",
-        "url": "https://www.keychron.com/cdn/shop/files/B6-Pro-Iconic-Features.jpg?v=1761279632&width=1000",
-        "condition": "new",
-        "featured": true,
-        "isDemo": false,
-        "noCrop": false,
-        "sortOrder": 1
-    },
-    {
-        "id": 1777149291882,
-        "title": "LOFREE keyboard  flow lite 84",
-        "price": "80000",
-        "originalPrice": "186000",
-        "currency": "د.ع",
-        "category": "pc",
-        "quantity": 0,
-        "isSoldOut": true,
-        "image": "https://www.lofree.co/cdn/shop/files/Flow84_White_PI03.webp?v=1727493654&width=800",
-        "description": "Lofree Flow Lite 84 - الأناقة البيضاء في متناول يدك ⌨️✨\nأهم المميزات باختصار ⚡\nتصميم فائق النحافة: لوحة ميكانيكية (Low-Profile) تجمع بين الأناقة والراحة لمعصم اليد 💎.\nأنعم تجربة طباعة: بفضل سويتشات Specter POM التي تزداد نعومة مع كل ضغطة ☁️.\nزر الإيموجي السريع: عبّر عن مشاعرك بضغطة زر واحدة مخصصة للرموز التعبيرية 😍.\nصوت هادئ وممتع: تقنية Gasket Mount تمنحك صوتاً \"ثقياً\" وناعماً بدون ضجيج 🔊.\nتحكم كامل: بكرة ميكانيكية أنيقة للتحكم السريع في مستوى الصوت 🔄.\nالمواصفات التقنية 🛠️\nاللون: أبيض لؤلؤي (Off-white) مع لمسات رمادية فاتحة ⚪.\nعدد المفاتيح: 84 مفتاحاً (توزيع 75%) لتوفير مساحة المكتب 📏.\nنوع الاتصال: ثلاثي الأوضاع (بلوتوث 5.4، لاسلكي 2.4G، سلكي USB-C) 📶.\nسرعة الاستجابة: 1000Hz (في وضع اللاسلكي 2.4G) للأداء السريع 🚀.\nالتوافق: تدعم أنظمة (Windows, macOS, iOS, Android) مع سهولة التبديل 💻📱.\nالبطارية: سعة 2000mAh تدوم طويلاً مع منفذ شحن سريع 🔋.\nالإضاءة: إضاءة خلفية LED بيضاء هادئة قابلة للتعديل 💡.\nالمواد: مفاتيح PBT عالية الجودة مقاومة للتآكل واللمعان ⌨️.",
-        "url": "https://www.lofree.co/products/flow-lite84-mechanical-keyboard#:~:text=The%20Flow%20Lite84%20is%20designed,Satisfying%20Acoustics.",
-        "condition": "new",
-        "featured": false,
-        "isDemo": false,
-        "noCrop": false,
-        "sortOrder": 2
-    },
-    {
-        "id": 1779378765389,
-        "title": "Mormaii FLEXXXA SLIM Professional Beach Tennis Paddle",
-        "price": "60000",
-        "originalPrice": "280000",
-        "currency": "د.ع",
-        "category": "photography",
-        "quantity": 0,
-        "isSoldOut": true,
-        "image": "https://iambeachtennis.com/cdn/shop/products/iambeachtennis_mormaii-beach-tennis_raquete-mormaii-flexxxa-slim-professional-advanced-beach-tennis-paddle.jpg?v=1671253238",
-        "description": "مضرب Mormaii FLEXXXA 2022.. السلاح السري للمحترفين في ملاعب الـ Beach Tennis\n\n🔴 تطور واحترافية: هذا المضرب مو مجرد أداة، هذا \"Flexxxa\" إصدار 2022 المصمم خصيصاً للاعبين المحترفين والمتقدمين اللي يدورون على دمج مثالي بين القوة والتحكم، ويخليك تسيطر على كل ضربة بالملعب بثقة مطلقة.\n\n⭕ هيكل كاربوني متين: المضرب مصنوع بالكامل من الكاربون 3K (الفريم والوجه)، وهذا الشي يعطيك مرونة عالية جداً وقوة دفع خرافية للكرة، وبنفس الوقت يحافظ على استقرار المضرب حتى وية أقوى الضربات.\n\n✅ مواصفات \"توب\" للآداء العالي:\n\nالقلب: حشوة EVA Soft اللي تمتص الصدمات وتعطيك شعور مريح جداً بالإيد وتساعدك بضربات دقيقة ومتحكم بها.\n\nالسطح: يتميز بـ 32 ثقب مع سطح خشن يساعدك بزيادة \"السبين\" (Spin) والسيطرة على مسار الكرة.\n\nالوزن والمقاس: وزن مثالي (حوالي 330 غرام) وطول 50 سم، يعني خفة بالحركة وسرعة استجابة مذهلة وقت التبادل السريع.\n\n🟩 تصميم يريحك بالمباريات: المضرب متوازن جداً ويقلل من تعب الإيد حتى بالمباريات الطويلة والمجهدة، ويجي وياه \"كفر\" (حقيبة) أصلية تحمي المضرب من الخدوش والأوساخ بعد كل طلعة.\n\n🟢 ماركة غنية عن التعريف: Mormaii هي الملكة بمجال الـ Beach Tennis، وكل قطعة من إصداراتهم هي استثمار بمعداتك الرياضية لتعيش وياك عمر وتتحمل أصعب ظروف اللعب على الرمل.\n\n🟥 الكمية محدودة: إذا تريد تنقل مستواك لمرحلة الاحتراف وتلعب بمضرب بطل، لا تتردد. اتصل بينا أو راسلنا على الخاص واحجز قطعتك قبل لا تخلص الوجبة، والتوصيل مالتنا سريع ويوصلك لكل مكان بالعراق وتدلل علينا!\n\nMormaii FLEXXXA 2022 Professional Beach Tennis Racket\nڕاکێتی تێنسی کەنار دەریا مۆرمای فلێکسا ٢٠٢٢",
-        "url": "https://iambeachtennis.com/products/mormaii-flexxxa-slim-2022-professional-beach-tennis-paddle?_su_rec=YEgJ4E2yE48SlPAeagYp_u0gIRlcUx6MJhlcOvcMhqco85rzeowuSzGGcTyNucPdgnEec6EZzlPn1bFDzcevb_VSg05aElwJUlJVnll3aDgCjMz_VQPSVlmnG4tUrNKdSp5CRvUYnK9-ZxGoM8NsYr-DVxyaBds5EumZdUlM5U5JcgS1Kdig7-vyVGmpfmWleAVvAvZivlY6xZ7gsy7lvmrhBwtbhjmIJXgshDwpXed1byqsWdN3nZ4GnDTo4e9lbaZNaRviWJInRsa_23I0kNJQCyiWPJcsxjkFYNql1RXV72nYrRs&_su_rec_id=7b736abc-c9b4-4811-88cb-af3356671570-1779378627",
-        "condition": "new",
-        "featured": false,
-        "isDemo": false,
-        "noCrop": false,
-        "sortOrder": 3
-    },
-    {
         "id": 1790880308188,
         "title": "BOBOVR S3 Pro Super Strap - For Quest 3 & 3S شريط خاص للميتاكويست ",
         "price": "90000",
@@ -134,82 +81,10 @@ const products = [
         "sortOrder": 6
     },
     {
-        "id": 1790879102838,
-        "title": "Holoswim 2S Smart Swim Goggles, Digital Real-time Display AR Goggles  نظارات سباحة خرافية",
-        "price": "70000",
-        "originalPrice": "150000",
-        "currency": "د.ع",
-        "category": "camping",
-        "quantity": 0,
-        "isSoldOut": true,
-        "image": "https://m.media-amazon.com/images/I/71kddRk-EvL._AC_SX522_.jpg",
-        "description": "مناظير السباحة الذكية Holoswim 2S هي نظارات سباحة متطورة تدعم تقنية الواقع المعزز (AR) ومخصصة لتتبع الأداء الرياضي داخل المي.\nوهذه هي أبرز مواصفات ومميزات النظارة باللهجة العراقية:\nالشاشة والعرض (AR Display)\n• شاشة مدمجة بالعدسة: تعرض لك معلومات حية ومباشرة كدام عينك وأنت تسبح (مثل الوقت، الأمتار، الجولات، والسرعة) بدون ما تحتاج توقف وتشوف ساعتك.\n• تقنية متطورة: تستخدم نظام (AR Holographic Waveguide) وبدقة وضوح 128×64 بكسل بشاشة أحادية اللون (ماتريكس أخضر) وزاوية رؤية 25 درجة حتى تشوف الأرقام بوضوح عالي تحت المي.\nالذكاء الاصطناعي والتتبع\n• حساس حركة سداسي المحاور: بيه مستشعر (IMU 6-axis) ويا خوارزميات ذكاء اصطناعي ذكية، تحسب وتعرف 12 مؤشر مختلف للسباحة، مثل نوع السحبة (الستروك)، الـ SWOLF، والسرعة، وبدقة توصل لـ 99.8%.\n• تطبيق Holosport: النظارة تتزامن ويا تطبيق Holosport ع التلفون بعد ما تخلص سباحة، حتى يطلعلك تقرير كامل وتحليل لأدائك، وتكدر تخلي أهداف معينة لتمارينك.\nالتصميم والبطارية\n• الوزن والراحة: وزنها خفيف تقريباً 70 غرام، وتجي وياها 4 قطع لجسر الأنف (Nose bridges) بأحجام مختلفة (S, M, L, XL) حتى تقعد فيت ومريحة على أي وجه وما تعبر مي.\n• مقاومة المي والضباب: مقاومة للمي بمعيار قوي جداً (IPX8 / IP68)، والعدسات مالتها مغلفة بطبقة نانو ضد الضباب حاصلة على شهادة TÜV، يعني ما تغوش العين حتى لو انحكت أكثر من 1000 مرة.\n• البطارية والشحن: بيها بطارية ليثيوم بسعة 70mAh تطول وياك حد 4 ساعات استخدام متواصل، وتنشحن عن طريق كابل مغناطيسي مريح يطول حوالي ساعتين حتى يقبط شحن.\nميزات إضافية\n• بدون اشتراكات: كل ميزات الذكاء الاصطناعي وتتبع البيانات مجانية بالكامل ومحفوظة إلك بدون أي اشتراك شهري.\n• تشتغل بالمي المفتوح: تكدر تربطها بساعات ذكية مثل ساعات Garmin أو Apple Watch حتى تعرضلك البيانات وتشتغل وياك حتى بالبحيرات أو البحار (المي المفتوح).",
-        "url": "https://m.media-amazon.com/images/I/71kddRk-EvL._AC_SX522_.jpg",
-        "condition": "used",
-        "featured": true,
-        "isDemo": false,
-        "noCrop": false,
-        "sortOrder": 7
-    },
-    {
-        "id": 1790877628571,
-        "title": "Q10 Smart Ear Canal Detector, SEALED - New in Box كبس فاحص اذن ",
-        "price": "30000",
-        "originalPrice": "50000",
-        "currency": "د.ع",
-        "category": "home",
-        "quantity": 1,
-        "isSoldOut": false,
-        "image": "https://s.alicdn.com/@sc04/kf/H73cb9c960a1c47c087d09da8e38247a3z.jpg?avif=close&webp=close",
-        "description": "كاشف ذكي مع شاشة (Q10) - منظار تنظيف الأذن 1080P HD\n🔍 الآن العناية بالأذن تتم بسهولة فائقة\n✨ المميزات:\n✅ شاشة عرض مدمجة - bina mobile connect kiye مشاهدة مباشرة.\n✅ عدسة 1080P HD - صورة/فيديو واضح.\n✅ خيار التقاط الصور ومقاطع الفيديو.\n✅ تصميم آمن مع نصائح صديقة للأذن.\n✅ قابل لإعادة الشحن ومحمول.",
-        "url": "https://s.alicdn.com/@sc04/kf/H73cb9c960a1c47c087d09da8e38247a3z.jpg?avif=close&webp=close",
-        "condition": "new",
-        "featured": false,
-        "isDemo": false,
-        "noCrop": false,
-        "sortOrder": 8
-    },
-    {
-        "id": 1790877355777,
-        "title": "Fifine microphone A6V مايك فيفاين ",
-        "price": "35000",
-        "originalPrice": "55000",
-        "currency": "د.ع",
-        "category": "photography",
-        "quantity": 0,
-        "isSoldOut": true,
-        "image": "https://fifinemicrophone.com/cdn/shop/files/FIFINEAmpliGameA6VUSBRGBMicrophoneforGaming.jpg?v=1767063753&width=1100",
-        "description": "For flawless broadcasts? Get FIFINE AmpliGame A6V USB condenser microphone! Vibrant RGB, a pop filter, built-in shock mount, gain control, and a sturdy tripod stand keep your gaming and streaming voice natural, stable, and confidently precise.",
-        "url": "https://fifinemicrophone.com/cdn/shop/files/FIFINE-A6V-microphone-black-left.png?v=1767063492&width=1100",
-        "condition": "new",
-        "featured": true,
-        "isDemo": false,
-        "noCrop": false,
-        "sortOrder": 9
-    },
-    {
-        "id": 1790816049556,
-        "title": "CHAOMIN Inverter 12v to 110v,6000W Pure Sine Wave Power Inverter Dc 12V to 220V,",
-        "price": "60000",
-        "originalPrice": "120000",
-        "currency": "د.ع",
-        "category": "camping",
-        "quantity": 1,
-        "isSoldOut": false,
-        "image": "https://http2.mlstatic.com/D_NQ_NP_634214-MLB109897623162_042026-O.webp",
-        "description": "MULTI-PURPOSE - Make this inverter your essential car accessories and camping accessories. Simply connect the DC battery cables directly to your 12 Volt DC battery from your car, truck, van, trailer, or RV to power your camping heater, small appliances, laptops, tablets, smartphones, gaming consoles and many other vehicle electronics.\nLED DISPLAY - Can show your battery power supply, battery input voltage, AC output voltage, output charge, overvoltage, undervoltage,overload/short circuit warning, power on/off.Uses The Control with the light display for better monitoring actual working status,convenient for you to master the power inverter working status(battery level indicator,audible alarm ).\nMULTI PROTECTION- Built-in fuses, safe charging design and cooling fan prevents the car power converter from over-heat,saving power and energy.over voltage, overload, over-current, short circuiting, under-voltage, overheating, short circuit protection.",
-        "url": "https://http2.mlstatic.com/D_NQ_NP_634214-MLB109897623162_042026-O.webp",
-        "condition": "new",
-        "featured": true,
-        "isDemo": false,
-        "noCrop": false,
-        "sortOrder": 10
-    },
-    {
         "id": 1790815925173,
         "title": "فاحص اعطال TOPDON TOPSCAN Lite Pocket-Size Bluetooth Scan Tool w/Bi-Directional Controls",
-        "price": "50000",
-        "originalPrice": "100000",
+        "price": "80000",
+        "originalPrice": "150000",
         "currency": "د.ع",
         "category": "home",
         "quantity": 1,
@@ -221,7 +96,7 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 11
+        "sortOrder": 7
     },
     {
         "id": 1790815410557,
@@ -238,7 +113,7 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 12
+        "sortOrder": 8
     },
     {
         "id": 1790462797558,
@@ -256,7 +131,7 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 13
+        "sortOrder": 9
     },
     {
         "id": 1790462559566,
@@ -274,7 +149,7 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 14
+        "sortOrder": 10
     },
     {
         "id": 1789808812625,
@@ -291,7 +166,7 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 15
+        "sortOrder": 11
     },
     {
         "id": 1789809625269,
@@ -309,7 +184,7 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 16
+        "sortOrder": 12
     },
     {
         "id": 1789809313238,
@@ -327,7 +202,7 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 17
+        "sortOrder": 13
     },
     {
         "id": 1789809181784,
@@ -345,7 +220,7 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 18
+        "sortOrder": 14
     },
     {
         "id": 1779378489358,
@@ -363,7 +238,7 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 19
+        "sortOrder": 15
     },
     {
         "id": 1777148744013,
@@ -379,8 +254,44 @@ const products = [
         "condition": "new",
         "featured": true,
         "isDemo": false,
-        "sortOrder": 20,
+        "sortOrder": 16,
         "originalPrice": "178000"
+    },
+    {
+        "id": 1790877355777,
+        "title": "Fifine microphone A6V مايك فيفاين ",
+        "price": "35000",
+        "originalPrice": "55000",
+        "currency": "د.ع",
+        "category": "photography",
+        "quantity": 0,
+        "isSoldOut": true,
+        "image": "https://fifinemicrophone.com/cdn/shop/files/FIFINEAmpliGameA6VUSBRGBMicrophoneforGaming.jpg?v=1767063753&width=1100",
+        "description": "For flawless broadcasts? Get FIFINE AmpliGame A6V USB condenser microphone! Vibrant RGB, a pop filter, built-in shock mount, gain control, and a sturdy tripod stand keep your gaming and streaming voice natural, stable, and confidently precise.",
+        "url": "https://fifinemicrophone.com/cdn/shop/files/FIFINE-A6V-microphone-black-left.png?v=1767063492&width=1100",
+        "condition": "new",
+        "featured": false,
+        "isDemo": false,
+        "noCrop": false,
+        "sortOrder": 17
+    },
+    {
+        "id": 1779378765389,
+        "title": "Mormaii FLEXXXA SLIM Professional Beach Tennis Paddle",
+        "price": "60000",
+        "originalPrice": "280000",
+        "currency": "د.ع",
+        "category": "photography",
+        "quantity": 0,
+        "isSoldOut": true,
+        "image": "https://iambeachtennis.com/cdn/shop/products/iambeachtennis_mormaii-beach-tennis_raquete-mormaii-flexxxa-slim-professional-advanced-beach-tennis-paddle.jpg?v=1671253238",
+        "description": "مضرب Mormaii FLEXXXA 2022.. السلاح السري للمحترفين في ملاعب الـ Beach Tennis\n\n🔴 تطور واحترافية: هذا المضرب مو مجرد أداة، هذا \"Flexxxa\" إصدار 2022 المصمم خصيصاً للاعبين المحترفين والمتقدمين اللي يدورون على دمج مثالي بين القوة والتحكم، ويخليك تسيطر على كل ضربة بالملعب بثقة مطلقة.\n\n⭕ هيكل كاربوني متين: المضرب مصنوع بالكامل من الكاربون 3K (الفريم والوجه)، وهذا الشي يعطيك مرونة عالية جداً وقوة دفع خرافية للكرة، وبنفس الوقت يحافظ على استقرار المضرب حتى وية أقوى الضربات.\n\n✅ مواصفات \"توب\" للآداء العالي:\n\nالقلب: حشوة EVA Soft اللي تمتص الصدمات وتعطيك شعور مريح جداً بالإيد وتساعدك بضربات دقيقة ومتحكم بها.\n\nالسطح: يتميز بـ 32 ثقب مع سطح خشن يساعدك بزيادة \"السبين\" (Spin) والسيطرة على مسار الكرة.\n\nالوزن والمقاس: وزن مثالي (حوالي 330 غرام) وطول 50 سم، يعني خفة بالحركة وسرعة استجابة مذهلة وقت التبادل السريع.\n\n🟩 تصميم يريحك بالمباريات: المضرب متوازن جداً ويقلل من تعب الإيد حتى بالمباريات الطويلة والمجهدة، ويجي وياه \"كفر\" (حقيبة) أصلية تحمي المضرب من الخدوش والأوساخ بعد كل طلعة.\n\n🟢 ماركة غنية عن التعريف: Mormaii هي الملكة بمجال الـ Beach Tennis، وكل قطعة من إصداراتهم هي استثمار بمعداتك الرياضية لتعيش وياك عمر وتتحمل أصعب ظروف اللعب على الرمل.\n\n🟥 الكمية محدودة: إذا تريد تنقل مستواك لمرحلة الاحتراف وتلعب بمضرب بطل، لا تتردد. اتصل بينا أو راسلنا على الخاص واحجز قطعتك قبل لا تخلص الوجبة، والتوصيل مالتنا سريع ويوصلك لكل مكان بالعراق وتدلل علينا!\n\nMormaii FLEXXXA 2022 Professional Beach Tennis Racket\nڕاکێتی تێنسی کەنار دەریا مۆرمای فلێکسا ٢٠٢٢",
+        "url": "https://iambeachtennis.com/products/mormaii-flexxxa-slim-2022-professional-beach-tennis-paddle?_su_rec=YEgJ4E2yE48SlPAeagYp_u0gIRlcUx6MJhlcOvcMhqco85rzeowuSzGGcTyNucPdgnEec6EZzlPn1bFDzcevb_VSg05aElwJUlJVnll3aDgCjMz_VQPSVlmnG4tUrNKdSp5CRvUYnK9-ZxGoM8NsYr-DVxyaBds5EumZdUlM5U5JcgS1Kdig7-vyVGmpfmWleAVvAvZivlY6xZ7gsy7lvmrhBwtbhjmIJXgshDwpXed1byqsWdN3nZ4GnDTo4e9lbaZNaRviWJInRsa_23I0kNJQCyiWPJcsxjkFYNql1RXV72nYrRs&_su_rec_id=7b736abc-c9b4-4811-88cb-af3356671570-1779378627",
+        "condition": "new",
+        "featured": false,
+        "isDemo": false,
+        "noCrop": false,
+        "sortOrder": 18
     },
     {
         "id": 1776611968243,
@@ -398,7 +309,7 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 21
+        "sortOrder": 18
     },
     {
         "id": 1776611664989,
@@ -416,7 +327,7 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 22
+        "sortOrder": 19
     },
     {
         "id": 1776611502245,
@@ -434,7 +345,7 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 23
+        "sortOrder": 20
     },
     {
         "id": 10,
@@ -450,7 +361,7 @@ const products = [
         "condition": "new",
         "featured": false,
         "isDemo": true,
-        "sortOrder": 24,
+        "sortOrder": 21,
         "originalPrice": "50000"
     },
     {
@@ -467,7 +378,7 @@ const products = [
         "condition": "new",
         "featured": false,
         "isDemo": true,
-        "sortOrder": 25,
+        "sortOrder": 22,
         "originalPrice": "55000"
     },
     {
@@ -484,7 +395,7 @@ const products = [
         "condition": "new",
         "featured": false,
         "isDemo": true,
-        "sortOrder": 26,
+        "sortOrder": 23,
         "originalPrice": "80000"
     },
     {
@@ -501,8 +412,26 @@ const products = [
         "condition": "new",
         "featured": false,
         "isDemo": true,
-        "sortOrder": 27,
+        "sortOrder": 24,
         "originalPrice": "250000"
+    },
+    {
+        "id": 1790877628571,
+        "title": "Q10 Smart Ear Canal Detector, SEALED - New in Box كبس فاحص اذن ",
+        "price": "30000",
+        "originalPrice": "50000",
+        "currency": "د.ع",
+        "category": "home",
+        "quantity": 0,
+        "isSoldOut": true,
+        "image": "https://s.alicdn.com/@sc04/kf/H73cb9c960a1c47c087d09da8e38247a3z.jpg?avif=close&webp=close",
+        "description": "كاشف ذكي مع شاشة (Q10) - منظار تنظيف الأذن 1080P HD\n🔍 الآن العناية بالأذن تتم بسهولة فائقة\n✨ المميزات:\n✅ شاشة عرض مدمجة - bina mobile connect kiye مشاهدة مباشرة.\n✅ عدسة 1080P HD - صورة/فيديو واضح.\n✅ خيار التقاط الصور ومقاطع الفيديو.\n✅ تصميم آمن مع نصائح صديقة للأذن.\n✅ قابل لإعادة الشحن ومحمول.",
+        "url": "https://s.alicdn.com/@sc04/kf/H73cb9c960a1c47c087d09da8e38247a3z.jpg?avif=close&webp=close",
+        "condition": "new",
+        "featured": false,
+        "isDemo": false,
+        "noCrop": false,
+        "sortOrder": 25
     },
     {
         "id": 3,
@@ -518,7 +447,7 @@ const products = [
         "condition": "new",
         "featured": false,
         "isDemo": true,
-        "sortOrder": 28,
+        "sortOrder": 25,
         "originalPrice": "100000"
     },
     {
@@ -535,8 +464,26 @@ const products = [
         "condition": "new",
         "featured": false,
         "isDemo": true,
-        "sortOrder": 29,
+        "sortOrder": 26,
         "originalPrice": "150000"
+    },
+    {
+        "id": 1790879102838,
+        "title": "Holoswim 2S Smart Swim Goggles, Digital Real-time Display AR Goggles  نظارات سباحة خرافية",
+        "price": "70000",
+        "originalPrice": "150000",
+        "currency": "د.ع",
+        "category": "camping",
+        "quantity": 0,
+        "isSoldOut": true,
+        "image": "https://m.media-amazon.com/images/I/71kddRk-EvL._AC_SX522_.jpg",
+        "description": "مناظير السباحة الذكية Holoswim 2S هي نظارات سباحة متطورة تدعم تقنية الواقع المعزز (AR) ومخصصة لتتبع الأداء الرياضي داخل المي.\nوهذه هي أبرز مواصفات ومميزات النظارة باللهجة العراقية:\nالشاشة والعرض (AR Display)\n• شاشة مدمجة بالعدسة: تعرض لك معلومات حية ومباشرة كدام عينك وأنت تسبح (مثل الوقت، الأمتار، الجولات، والسرعة) بدون ما تحتاج توقف وتشوف ساعتك.\n• تقنية متطورة: تستخدم نظام (AR Holographic Waveguide) وبدقة وضوح 128×64 بكسل بشاشة أحادية اللون (ماتريكس أخضر) وزاوية رؤية 25 درجة حتى تشوف الأرقام بوضوح عالي تحت المي.\nالذكاء الاصطناعي والتتبع\n• حساس حركة سداسي المحاور: بيه مستشعر (IMU 6-axis) ويا خوارزميات ذكاء اصطناعي ذكية، تحسب وتعرف 12 مؤشر مختلف للسباحة، مثل نوع السحبة (الستروك)، الـ SWOLF، والسرعة، وبدقة توصل لـ 99.8%.\n• تطبيق Holosport: النظارة تتزامن ويا تطبيق Holosport ع التلفون بعد ما تخلص سباحة، حتى يطلعلك تقرير كامل وتحليل لأدائك، وتكدر تخلي أهداف معينة لتمارينك.\nالتصميم والبطارية\n• الوزن والراحة: وزنها خفيف تقريباً 70 غرام، وتجي وياها 4 قطع لجسر الأنف (Nose bridges) بأحجام مختلفة (S, M, L, XL) حتى تقعد فيت ومريحة على أي وجه وما تعبر مي.\n• مقاومة المي والضباب: مقاومة للمي بمعيار قوي جداً (IPX8 / IP68)، والعدسات مالتها مغلفة بطبقة نانو ضد الضباب حاصلة على شهادة TÜV، يعني ما تغوش العين حتى لو انحكت أكثر من 1000 مرة.\n• البطارية والشحن: بيها بطارية ليثيوم بسعة 70mAh تطول وياك حد 4 ساعات استخدام متواصل، وتنشحن عن طريق كابل مغناطيسي مريح يطول حوالي ساعتين حتى يقبط شحن.\nميزات إضافية\n• بدون اشتراكات: كل ميزات الذكاء الاصطناعي وتتبع البيانات مجانية بالكامل ومحفوظة إلك بدون أي اشتراك شهري.\n• تشتغل بالمي المفتوح: تكدر تربطها بساعات ذكية مثل ساعات Garmin أو Apple Watch حتى تعرضلك البيانات وتشتغل وياك حتى بالبحيرات أو البحار (المي المفتوح).",
+        "url": "https://m.media-amazon.com/images/I/71kddRk-EvL._AC_SX522_.jpg",
+        "condition": "used",
+        "featured": false,
+        "isDemo": false,
+        "noCrop": false,
+        "sortOrder": 27
     },
     {
         "id": 1,
@@ -552,7 +499,60 @@ const products = [
         "condition": "new",
         "featured": false,
         "isDemo": true,
-        "sortOrder": 30,
+        "sortOrder": 27,
         "originalPrice": "500000"
+    },
+    {
+        "id": 1790816049556,
+        "title": "CHAOMIN Inverter 12v to 110v,6000W Pure Sine Wave Power Inverter Dc 12V to 220V,",
+        "price": "60000",
+        "originalPrice": "120000",
+        "currency": "د.ع",
+        "category": "camping",
+        "quantity": 0,
+        "isSoldOut": true,
+        "image": "https://http2.mlstatic.com/D_NQ_NP_634214-MLB109897623162_042026-O.webp",
+        "description": "MULTI-PURPOSE - Make this inverter your essential car accessories and camping accessories. Simply connect the DC battery cables directly to your 12 Volt DC battery from your car, truck, van, trailer, or RV to power your camping heater, small appliances, laptops, tablets, smartphones, gaming consoles and many other vehicle electronics.\nLED DISPLAY - Can show your battery power supply, battery input voltage, AC output voltage, output charge, overvoltage, undervoltage,overload/short circuit warning, power on/off.Uses The Control with the light display for better monitoring actual working status,convenient for you to master the power inverter working status(battery level indicator,audible alarm ).\nMULTI PROTECTION- Built-in fuses, safe charging design and cooling fan prevents the car power converter from over-heat,saving power and energy.over voltage, overload, over-current, short circuiting, under-voltage, overheating, short circuit protection.",
+        "url": "https://http2.mlstatic.com/D_NQ_NP_634214-MLB109897623162_042026-O.webp",
+        "condition": "new",
+        "featured": true,
+        "isDemo": false,
+        "noCrop": false,
+        "sortOrder": 28
+    },
+    {
+        "id": 1790878732474,
+        "title": "Keychron b6 pro keyboard كيبورد جودة عالية للماك ",
+        "price": "45000",
+        "currency": "د.ع",
+        "category": "pc",
+        "quantity": 0,
+        "isSoldOut": true,
+        "image": "https://www.keychron.com/cdn/shop/files/B6-Pro-Iconic-Features.jpg?v=1761279632&width=1000",
+        "description": "لوحة المفاتيح Keychron B6 Pro هي كيبورد لاسلكي فائق النحافة وكامل الحجم مصمم خصيصاً للإنتاجية والعمل المكتبي الهادئ.\nالمواصفات الرئيسية\n• الحجم والتصميم: كامل الحجم (100% مع لوحة أرقام Numpad)، بتخطيط يضم 109 مفتاحاً، وبتصميم فائق النحافة.\n• خيارات الاتصال: يدعم 3 طرق للاتصال (لاسلكي 2.4 جيجاهرتز، بلوتوث 5.2، وسلكي عبر كابل USB Type-C).\n• معدل الاستطلاع (Polling Rate): يصل إلى 1000 هرتز في وضع 2.4GHz والوضع السلكي، و100 هرتز في وضع البلوتوث.\n• عمر البطارية: بطارية بسعة 800 أمبير/ساعة توفر ما يصل إلى 1200 ساعة من الاستخدام المتواصل، مع منفذ شحن USB-C.\n• التوافق والبرمجيات: متوافق بسلاسة مع أنظمة تشغيل Windows و macOS و iOS، ويدعم التخصيص وإعادة تعيين المفاتيح عبر تطبيق الويب [Keychron Launcher] دون الحاجة لتثبيت برامج دائمية.\n• نوع المفاتيح: مفاتيح مقصية (Scissor switches) هادئة ومريحة للكتابة الطويلة.",
+        "url": "https://www.keychron.com/cdn/shop/files/B6-Pro-Iconic-Features.jpg?v=1761279632&width=1000",
+        "condition": "new",
+        "featured": false,
+        "isDemo": false,
+        "noCrop": false,
+        "sortOrder": 29
+    },
+    {
+        "id": 1777149291882,
+        "title": "LOFREE keyboard  flow lite 84",
+        "price": "80000",
+        "originalPrice": "186000",
+        "currency": "د.ع",
+        "category": "pc",
+        "quantity": 0,
+        "isSoldOut": true,
+        "image": "https://www.lofree.co/cdn/shop/files/Flow84_White_PI03.webp?v=1727493654&width=800",
+        "description": "Lofree Flow Lite 84 - الأناقة البيضاء في متناول يدك ⌨️✨\nأهم المميزات باختصار ⚡\nتصميم فائق النحافة: لوحة ميكانيكية (Low-Profile) تجمع بين الأناقة والراحة لمعصم اليد 💎.\nأنعم تجربة طباعة: بفضل سويتشات Specter POM التي تزداد نعومة مع كل ضغطة ☁️.\nزر الإيموجي السريع: عبّر عن مشاعرك بضغطة زر واحدة مخصصة للرموز التعبيرية 😍.\nصوت هادئ وممتع: تقنية Gasket Mount تمنحك صوتاً \"ثقياً\" وناعماً بدون ضجيج 🔊.\nتحكم كامل: بكرة ميكانيكية أنيقة للتحكم السريع في مستوى الصوت 🔄.\nالمواصفات التقنية 🛠️\nاللون: أبيض لؤلؤي (Off-white) مع لمسات رمادية فاتحة ⚪.\nعدد المفاتيح: 84 مفتاحاً (توزيع 75%) لتوفير مساحة المكتب 📏.\nنوع الاتصال: ثلاثي الأوضاع (بلوتوث 5.4، لاسلكي 2.4G، سلكي USB-C) 📶.\nسرعة الاستجابة: 1000Hz (في وضع اللاسلكي 2.4G) للأداء السريع 🚀.\nالتوافق: تدعم أنظمة (Windows, macOS, iOS, Android) مع سهولة التبديل 💻📱.\nالبطارية: سعة 2000mAh تدوم طويلاً مع منفذ شحن سريع 🔋.\nالإضاءة: إضاءة خلفية LED بيضاء هادئة قابلة للتعديل 💡.\nالمواد: مفاتيح PBT عالية الجودة مقاومة للتآكل واللمعان ⌨️.",
+        "url": "https://www.lofree.co/products/flow-lite84-mechanical-keyboard#:~:text=The%20Flow%20Lite84%20is%20designed,Satisfying%20Acoustics.",
+        "condition": "new",
+        "featured": false,
+        "isDemo": false,
+        "noCrop": false,
+        "sortOrder": 30
     }
 ];
