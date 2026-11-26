@@ -27,6 +27,24 @@ const categories = [
 
 const products = [
     {
+        "id": 1795698896185,
+        "title": "Moncler Maya Hooded Short Down Jacket جاكيت مونكلير قياس XL  ",
+        "price": "100000",
+        "originalPrice": "3,411,450",
+        "currency": "د.ع",
+        "category": "clothing",
+        "quantity": 1,
+        "isSoldOut": false,
+        "image": "https://moncler-cdn.thron.com/api/v1/content-delivery/shares/dpx6uv/contents/L20911A5360068950999_1/image/moncler-maya-hooded-short-down-jacket-men-black-moncler-0.jpg?w=1800&q_auto=highest",
+        "description": "XL القياس \n🧥 **جاكيت شتوي | جاكيت نفخ | مونكلير مايا بغطاء رأس – Moncler Maya Hooded Short Down Jacket**\n\nتصميم شتوي أنيق بغطاء رأس، حشوة دافئة وقصة قصيرة مميزة. يجمع بين الستايل الفخم والراحة، ومناسب للأجواء الباردة. ❄️\n",
+        "url": "https://www.moncler.com/en-us/men/outerwear/short-down-jackets/moncler-maya-hooded-short-down-jacket-black-L20911A5360068950999.html?size=7",
+        "condition": "new",
+        "featured": true,
+        "isDemo": false,
+        "noCrop": false,
+        "sortOrder": 1
+    },
+    {
         "id": 1790880308188,
         "title": "BOBOVR S3 Pro Super Strap - For Quest 3 & 3S شريط خاص للميتاكويست ",
         "price": "90000",
