@@ -50,7 +50,7 @@ const products = [
         "price": "50000",
         "originalPrice": "1,540,800",
         "currency": "د.ع",
-        "category": "clothing",
+        "category": "camping",
         "quantity": 1,
         "isSoldOut": false,
         "image": "https://images-dynamic-arcteryx.imgix.net/details/1350x1710/F26-X000011022-Beta-SV-Jacket-Black-Front-View.jpg?auto=format&q=70&fit=crop&fill=white&max-w=1350&max-h=1710&ixlib=react-9.10.0&w=799",
@@ -61,6 +61,24 @@ const products = [
         "isDemo": false,
         "noCrop": false,
         "sortOrder": 2
+    },
+    {
+        "id": 1795741985168,
+        "title": "attackshark X85 keyboard mechanical كيبورد مكنكال اتاك شارك ",
+        "price": "60000",
+        "originalPrice": "99000",
+        "currency": "د.ع",
+        "category": "pc",
+        "quantity": 1,
+        "isSoldOut": false,
+        "image": "https://attackshark.com/cdn/shop/files/X85_58458282-1c5f-44a3-99dd-f04a714b9f9e.jpg?v=1713408054&width=1000",
+        "description": "⌨️ **كيبورد ميكانيكي | كيبورد قيمنگ لاسلكي – ATTACK SHARK X85**\n\nكيبورد ميكانيكي بتصميم 75% مدمج، يحتوي على 81 زر مع عجلة تحكم، وإضاءة RGB. يدعم 3 طرق اتصال: Bluetooth و2.4GHz وUSB-C، مع بطارية 5000mAh ومفاتيح White Jade الخطية القابلة للتبديل (Hot-Swap)، وتصميم Gasket لكتابة أكثر راحة وصوت أنعم. 🎮\n\n",
+        "url": "https://attackshark.com/cdn/shop/files/X85_58458282-1c5f-44a3-99dd-f04a714b9f9e.jpg?v=1713408054&width=1000",
+        "condition": "new",
+        "featured": true,
+        "isDemo": false,
+        "noCrop": false,
+        "sortOrder": 3
     },
     {
         "id": 1795698896185,
