@@ -27,24 +27,6 @@ const categories = [
 
 const products = [
     {
-        "id": 1795698896185,
-        "title": "Moncler Maya Hooded Short Down Jacket جاكيت مونكلير قياس XL  ",
-        "price": "100000",
-        "originalPrice": "3,411,450",
-        "currency": "د.ع",
-        "category": "clothing",
-        "quantity": 1,
-        "isSoldOut": false,
-        "image": "https://moncler-cdn.thron.com/api/v1/content-delivery/shares/dpx6uv/contents/L20911A5360068950999_1/image/moncler-maya-hooded-short-down-jacket-men-black-moncler-0.jpg?w=1800&q_auto=highest",
-        "description": "XL القياس \n🧥 **جاكيت شتوي | جاكيت نفخ | مونكلير مايا بغطاء رأس – Moncler Maya Hooded Short Down Jacket**\n\nتصميم شتوي أنيق بغطاء رأس، حشوة دافئة وقصة قصيرة مميزة. يجمع بين الستايل الفخم والراحة، ومناسب للأجواء الباردة. ❄️\n",
-        "url": "https://www.moncler.com/en-us/men/outerwear/short-down-jackets/moncler-maya-hooded-short-down-jacket-black-L20911A5360068950999.html?size=7",
-        "condition": "new",
-        "featured": true,
-        "isDemo": false,
-        "noCrop": false,
-        "sortOrder": 1
-    },
-    {
         "id": 1790880308188,
         "title": "BOBOVR S3 Pro Super Strap - For Quest 3 & 3S شريط خاص للميتاكويست ",
         "price": "90000",
@@ -60,7 +42,43 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 4
+        "sortOrder": 1
+    },
+    {
+        "id": 1795699157026,
+        "title": "Arc'teryx SV Jacket 2XL جاكيت درع مطري اركتركس ",
+        "price": "50000",
+        "originalPrice": "1,540,800",
+        "currency": "د.ع",
+        "category": "clothing",
+        "quantity": 1,
+        "isSoldOut": false,
+        "image": "https://images-dynamic-arcteryx.imgix.net/details/1350x1710/F26-X000011022-Beta-SV-Jacket-Black-Front-View.jpg?auto=format&q=70&fit=crop&fill=white&max-w=1350&max-h=1710&ixlib=react-9.10.0&w=799",
+        "description": "🧥 جاكيت تقني | جاكيت أوت دور | جاكيت مقاوم للطقس – Beta SV Jacket Men's\n\nقياس XXL جاكيت تقني مصمم للظروف الجوية القاسية والأنشطة الخارجية، يوفر حماية من المطر والرياح مع تصميم عملي مناسب للتسلق والمغامرات. من مجموعة Arc'teryx Beta SV. 🏔️",
+        "url": "https://arcteryx.com/ca/en/shop/mens/beta-sv-jacket-1003",
+        "condition": "new",
+        "featured": true,
+        "isDemo": false,
+        "noCrop": false,
+        "sortOrder": 2
+    },
+    {
+        "id": 1795698896185,
+        "title": "Moncler Maya Hooded Short Down Jacket جاكيت مونكلير قياس XL  ",
+        "price": "100000",
+        "originalPrice": "3,411,450",
+        "currency": "د.ع",
+        "category": "clothing",
+        "quantity": 1,
+        "isSoldOut": false,
+        "image": "https://moncler-cdn.thron.com/api/v1/content-delivery/shares/dpx6uv/contents/L20911A5360068950999_1/image/moncler-maya-hooded-short-down-jacket-men-black-moncler-0.jpg?w=1800&q_auto=highest",
+        "description": "XL القياس \n🧥 **جاكيت شتوي | جاكيت نفخ | مونكلير مايا بغطاء رأس – Moncler Maya Hooded Short Down Jacket**\n\nتصميم شتوي أنيق بغطاء رأس، حشوة دافئة وقصة قصيرة مميزة. يجمع بين الستايل الفخم والراحة، ومناسب للأجواء الباردة. ❄️\n",
+        "url": "https://www.moncler.com/en-us/men/outerwear/short-down-jackets/moncler-maya-hooded-short-down-jacket-black-L20911A5360068950999.html?size=7",
+        "condition": "new",
+        "featured": true,
+        "isDemo": false,
+        "noCrop": false,
+        "sortOrder": 3
     },
     {
         "id": 1790880004628,
@@ -78,7 +96,7 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 5
+        "sortOrder": 4
     },
     {
         "id": 1790877912822,
@@ -96,7 +114,7 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 6
+        "sortOrder": 5
     },
     {
         "id": 1790815925173,
@@ -114,7 +132,7 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 7
+        "sortOrder": 6
     },
     {
         "id": 1790815410557,
@@ -131,7 +149,7 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 8
+        "sortOrder": 7
     },
     {
         "id": 1790462797558,
@@ -149,7 +167,7 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 9
+        "sortOrder": 8
     },
     {
         "id": 1790462559566,
@@ -167,7 +185,7 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 10
+        "sortOrder": 9
     },
     {
         "id": 1789808812625,
@@ -184,7 +202,7 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 11
+        "sortOrder": 10
     },
     {
         "id": 1789809625269,
@@ -202,7 +220,7 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 12
+        "sortOrder": 11
     },
     {
         "id": 1789809313238,
@@ -220,7 +238,7 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 13
+        "sortOrder": 12
     },
     {
         "id": 1789809181784,
@@ -238,7 +256,7 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 14
+        "sortOrder": 13
     },
     {
         "id": 1779378489358,
@@ -256,7 +274,7 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 15
+        "sortOrder": 14
     },
     {
         "id": 1777148744013,
@@ -272,7 +290,7 @@ const products = [
         "condition": "new",
         "featured": true,
         "isDemo": false,
-        "sortOrder": 16,
+        "sortOrder": 15,
         "originalPrice": "178000"
     },
     {
@@ -291,7 +309,7 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 17
+        "sortOrder": 16
     },
     {
         "id": 1779378765389,
@@ -309,7 +327,7 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 18
+        "sortOrder": 17
     },
     {
         "id": 1776611968243,
@@ -465,7 +483,7 @@ const products = [
         "condition": "new",
         "featured": false,
         "isDemo": true,
-        "sortOrder": 25,
+        "sortOrder": 26,
         "originalPrice": "100000"
     },
     {
@@ -482,7 +500,7 @@ const products = [
         "condition": "new",
         "featured": false,
         "isDemo": true,
-        "sortOrder": 26,
+        "sortOrder": 27,
         "originalPrice": "150000"
     },
     {
@@ -501,7 +519,7 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 27
+        "sortOrder": 28
     },
     {
         "id": 1,
@@ -517,7 +535,7 @@ const products = [
         "condition": "new",
         "featured": false,
         "isDemo": true,
-        "sortOrder": 27,
+        "sortOrder": 29,
         "originalPrice": "500000"
     },
     {
@@ -536,7 +554,7 @@ const products = [
         "featured": true,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 28
+        "sortOrder": 30
     },
     {
         "id": 1790878732474,
@@ -553,7 +571,7 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 29
+        "sortOrder": 31
     },
     {
         "id": 1777149291882,
@@ -571,6 +589,6 @@ const products = [
         "featured": false,
         "isDemo": false,
         "noCrop": false,
-        "sortOrder": 30
+        "sortOrder": 32
     }
 ];
