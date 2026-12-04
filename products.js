@@ -27,6 +27,23 @@ const categories = [
 
 const products = [
     {
+        "id": 1796402962314,
+        "title": "Flipper Zero Multi-tool Device for Geeks",
+        "price": "550000",
+        "currency": "د.ع",
+        "category": "pc",
+        "quantity": 1,
+        "isSoldOut": false,
+        "image": "https://cdn.flipper.net/zero_landing_what-is_inhand.png",
+        "description": "📡 **جهاز متعدد الاستخدامات | أداة أمن سيبراني | Flipper Zero**\n\nجهاز ذكي متعدد الوظائف للمهتمين بالتقنية والأمن السيبراني، يدعم NFC وRFID وInfrared وSub-GHz وBluetooth، ويتيح اختبار وتحليل الأنظمة والأجهزة اللاسلكية ضمن الاستخدام المصرّح به. ⚡\n\n📩 للطلب والاستفسار: راسلنا خاص",
+        "url": "https://cdn.flipper.net/zero_landing_what-is_inhand.png",
+        "condition": "new",
+        "featured": true,
+        "isDemo": false,
+        "noCrop": false,
+        "sortOrder": 1
+    },
+    {
         "id": 1790880308188,
         "title": "BOBOVR S3 Pro Super Strap - For Quest 3 & 3S شريط خاص للميتاكويست ",
         "price": "90000",
