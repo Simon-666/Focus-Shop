@@ -11,28 +11,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Universal WhatsApp handler for TikTok WebView & Mobile sandboxes
-    window.openWhatsApp = function(text, phone = '9647746264867') {
-        const cleanPhone = String(phone).replace(/[^0-9]/g, '');
-        const encoded = encodeURIComponent(text || '');
-        const nativeUrl = `whatsapp://send?phone=${cleanPhone}&text=${encoded}`;
-        const webUrl = `https://api.whatsapp.com/send?phone=${cleanPhone}&text=${encoded}`;
-
-        const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-        const inSandbox = isTikTok || isWebView || isMobile;
-
-        if (inSandbox) {
-            // Direct protocol handler to launch native WhatsApp application from inside WebView
-            window.location.href = nativeUrl;
-            
-            // Fallback timeout in case the app is not installed or protocol was blocked
-            setTimeout(() => {
-                if (document.hasFocus()) {
-                    window.open(webUrl, '_blank');
-                }
-            }, 1200);
-        } else {
-            window.open(webUrl, '_blank');
-        }
+    window.openWhatsApp = function(text) {
+        const baseUrl = 'https://wa.me/u4ft';
+        const finalUrl = text ? `${baseUrl}?text=${encodeURIComponent(text)}` : baseUrl;
+        window.open(finalUrl, '_blank', 'noopener,noreferrer');
     };
 
     // Global click interceptor for all WhatsApp links across the site
@@ -44,16 +26,13 @@ document.addEventListener('DOMContentLoaded', () => {
         try {
             const parsedUrl = new URL(href, window.location.href);
             const text = parsedUrl.searchParams.get('text') || '';
-            let phone = parsedUrl.searchParams.get('phone') || parsedUrl.pathname.replace(/^\/+/, '');
-            if (!phone || isNaN(parseInt(phone))) phone = '9647746264867';
-            
             e.preventDefault();
             e.stopPropagation();
-            window.openWhatsApp(text, phone);
+            window.openWhatsApp(text);
         } catch (err) {
             e.preventDefault();
             e.stopPropagation();
-            window.openWhatsApp('', '9647746264867');
+            window.openWhatsApp('');
         }
     });
 
@@ -408,8 +387,8 @@ document.addEventListener('DOMContentLoaded', () => {
             popupStockHtml = `<span class="popup-stock-badge stock-available">🟢 متوفر بالمخزون (${qty} قطعة)</span>`;
         }
 
-        const waBuy = `https://wa.me/9647746264867?text=${encodeURIComponent('مرحبا، أود شراء هذا المنتج:\n\nاسم المنتج: ' + p.title + '\nالسعر: ' + fp + ' ' + p.currency + '\nرمز المنتج: ' + p.id)}`;
-        const waRestock = `https://wa.me/9647746264867?text=${encodeURIComponent('مرحبا، أود الاستفسار عن إمكانية توفير المنتج عند توفره مجدداً:\n\nاسم المنتج: ' + p.title + '\nالسعر: ' + fp + ' ' + p.currency + '\nرمز المنتج: ' + p.id)}`;
+        const waBuy = `https://wa.me/u4ft?text=${encodeURIComponent('مرحبا، أود شراء هذا المنتج:\n\nاسم المنتج: ' + p.title + '\nالسعر: ' + fp + ' ' + p.currency + '\nرمز المنتج: ' + p.id)}`;
+        const waRestock = `https://wa.me/u4ft?text=${encodeURIComponent('مرحبا، أود الاستفسار عن إمكانية توفير المنتج عند توفره مجدداً:\n\nاسم المنتج: ' + p.title + '\nالسعر: ' + fp + ' ' + p.currency + '\nرمز المنتج: ' + p.id)}`;
 
         let buyBtn = '';
         if (isDemo) {

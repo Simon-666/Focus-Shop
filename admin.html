@@ -54,16 +54,20 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 30px;
+            margin-bottom: 24px;
             background: var(--card);
-            padding: 20px;
-            border-radius: 12px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            padding: 18px 24px;
+            border-radius: 14px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 14px;
         }
 
         h1 {
             margin: 0;
-            font-size: 1.5rem;
+            font-size: 1.45rem;
+            font-weight: 700;
         }
 
         .grid {
@@ -72,7 +76,7 @@
             gap: 20px;
         }
 
-        @media (max-width: 768px) {
+        @media (max-width: 820px) {
             .grid {
                 grid-template-columns: 1fr;
             }
@@ -80,31 +84,46 @@
 
         .card {
             background: var(--card);
-            padding: 20px;
-            border-radius: 12px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            padding: 22px;
+            border-radius: 14px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--item-border);
         }
 
         .admin-nav {
             display: flex;
-            gap: 15px;
-            margin-bottom: 20px;
+            gap: 12px;
+            margin-bottom: 22px;
+            flex-wrap: wrap;
+            align-items: center;
         }
 
         .admin-nav a {
-            padding: 10px 20px;
+            padding: 9px 18px;
             background: var(--card);
-            border-radius: 8px;
+            border-radius: 10px;
             text-decoration: none;
             color: var(--text);
-            font-weight: bold;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-            border: 2px solid transparent;
+            font-weight: 600;
+            font-size: 0.92rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+            border: 1.5px solid transparent;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .admin-nav a:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            transform: translateY(-1px);
         }
 
         .admin-nav a.active {
             border-color: var(--primary);
             color: var(--primary);
+            background: rgba(37, 99, 235, 0.08);
         }
 
         .form-group {
@@ -157,11 +176,20 @@
         .product-item {
             display: flex;
             align-items: center;
-            gap: 15px;
-            padding: 10px;
-            border-bottom: 1px solid var(--item-border);
+            gap: 14px;
+            padding: 12px 14px;
+            border-radius: 12px;
+            border: 1px solid var(--item-border);
+            background: var(--card);
+            margin-bottom: 10px;
             cursor: grab;
-            transition: background 0.2s;
+            transition: all 0.2s ease;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+        }
+
+        .product-item:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transform: translateY(-1px);
         }
 
         .product-item:active {
@@ -169,16 +197,19 @@
         }
 
         .product-item.dragging {
-            opacity: 0.5;
+            opacity: 0.45;
             background: var(--bg);
+            border-style: dashed;
         }
 
         .product-item img {
-            width: 50px;
-            height: 50px;
+            width: 56px;
+            height: 56px;
             object-fit: cover;
-            border-radius: 4px;
+            border-radius: 8px;
             pointer-events: none;
+            border: 1px solid var(--border);
+            flex-shrink: 0;
         }
 
         .product-info {
@@ -188,19 +219,273 @@
 
         .actions {
             display: flex;
-            gap: 5px;
+            gap: 6px;
         }
 
         .btn-edit {
             background: #f59e0b;
             color: white;
             font-size: 0.8rem;
+            padding: 6px 10px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.15s;
+        }
+
+        .btn-edit:hover {
+            background: #d97706;
         }
 
         .btn-delete {
             background: #ef4444;
             color: white;
             font-size: 0.8rem;
+            padding: 6px 10px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.15s;
+        }
+
+        .btn-delete:hover {
+            background: #dc2626;
+        }
+
+        /* Stats & Header for Lists */
+        .list-header-box {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 16px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--item-border);
+        }
+
+        .admin-stats-bar {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .stat-tag {
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 20px;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            color: var(--text);
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            text-decoration: none;
+        }
+
+        .stat-tag.active-tag {
+            background: #dcfce7;
+            color: #166534;
+            border-color: #86efac;
+        }
+
+        .stat-tag.sold-tag {
+            background: #fee2e2;
+            color: #991b1b;
+            border-color: #fca5a5;
+        }
+
+        .search-filter-wrapper input {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 9px 14px;
+            border-radius: 10px;
+            border: 1.5px solid var(--border);
+            font-size: 0.88rem;
+            background: var(--input-bg);
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .search-filter-wrapper input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18);
+        }
+
+        /* Sold Products Accordion Space */
+        .sold-section-card {
+            margin-top: 24px;
+            border-radius: 14px;
+            border: 1.5px solid rgba(239, 68, 68, 0.35);
+            background: rgba(239, 68, 68, 0.02);
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+            transition: border-color 0.2s;
+        }
+
+        .sold-accordion-header {
+            width: 100%;
+            background: rgba(239, 68, 68, 0.08);
+            border: none;
+            padding: 14px 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            text-align: right;
+            transition: background 0.2s;
+        }
+
+        .sold-accordion-header:hover {
+            background: rgba(239, 68, 68, 0.14);
+        }
+
+        .sold-header-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .sold-indicator-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #ef4444;
+            box-shadow: 0 0 6px rgba(239, 68, 68, 0.5);
+            display: inline-block;
+        }
+
+        .sold-title-text {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--text);
+            display: block;
+        }
+
+        .sold-subtitle-text {
+            font-size: 0.76rem;
+            color: var(--text);
+            opacity: 0.7;
+            display: block;
+            margin-top: 1px;
+        }
+
+        .sold-header-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .count-pill {
+            padding: 3px 9px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+
+        .count-pill.active-pill {
+            background: #dcfce7;
+            color: #15803d;
+        }
+
+        .count-pill.sold-pill {
+            background: #fee2e2;
+            color: #b91c1c;
+            border: 1px solid rgba(239, 68, 68, 0.3);
+        }
+
+        .accordion-chevron {
+            font-size: 0.82rem;
+            color: var(--text);
+            opacity: 0.6;
+            transition: transform 0.25s ease;
+            display: inline-block;
+        }
+
+        .sold-accordion-body {
+            padding: 16px;
+            background: var(--card);
+            border-top: 1px solid rgba(239, 68, 68, 0.15);
+        }
+
+        .sold-helper-tip {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            background: rgba(245, 158, 11, 0.08);
+            border: 1px solid rgba(245, 158, 11, 0.25);
+            border-radius: 8px;
+            padding: 9px 12px;
+            margin-bottom: 12px;
+            font-size: 0.82rem;
+            line-height: 1.4;
+            color: var(--text);
+        }
+
+        .empty-state-notice {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 24px 16px;
+            text-align: center;
+            color: var(--text);
+            opacity: 0.75;
+            gap: 6px;
+            background: rgba(0, 0, 0, 0.02);
+            border-radius: 10px;
+            margin: 8px 0;
+        }
+
+        .empty-state-notice span {
+            font-size: 1.8rem;
+        }
+
+        .empty-state-notice p {
+            margin: 0;
+            font-size: 0.85rem;
+        }
+
+        .btn-restore-stock {
+            background: #10b981;
+            color: white;
+            padding: 6px 10px;
+            border: none;
+            border-radius: 6px;
+            font-size: 0.78rem;
+            cursor: pointer;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            width: 100%;
+            transition: background 0.15s, transform 0.15s;
+        }
+
+        .btn-restore-stock:hover {
+            background: #059669;
+            transform: translateY(-1px);
+        }
+
+        .btn-mark-sold {
+            background: #f59e0b;
+            color: white;
+            padding: 6px 10px;
+            border: none;
+            border-radius: 6px;
+            font-size: 0.78rem;
+            cursor: pointer;
+            font-weight: 700;
+            width: 100%;
+            transition: background 0.15s, transform 0.15s;
+        }
+
+        .btn-mark-sold:hover {
+            background: #d97706;
+            transform: translateY(-1px);
         }
 
         #output-container {
@@ -307,7 +592,8 @@
             </div>
         </header>
 
-        <div class="admin-nav">`n            <a href="index.html" style="background: rgba(37,99,235,0.1); border: 1.5px solid #2563eb; color: #2563eb;">العودة للمتجر 🛍️</a>
+        <div class="admin-nav">
+            <a href="index.html" style="background: rgba(37,99,235,0.1); border: 1.5px solid #2563eb; color: #2563eb;">العودة للمتجر 🛍️</a>
             <a href="admin.html" class="active">المنتجات</a>
             <a href="admin-blog.html">المدونة</a>
             <a href="javascript:void(0)" onclick="openPushGuideModal()" style="background: linear-gradient(135deg, rgba(245, 158, 11, 0.15), rgba(239, 68, 68, 0.15)); border: 1.5px solid #f59e0b; color: #d97706; display: inline-flex; align-items: center; gap: 6px;">
@@ -400,9 +686,60 @@
             </div>
 
             <!-- List Section -->
-            <div class="card">
-                <h2>المنتجات الحالية (<span id="count">0</span>)</h2>
+            <div class="card product-list-card">
+                <div class="list-header-box">
+                    <div>
+                        <h2 style="margin: 0 0 6px 0; font-size: 1.25rem; display: flex; align-items: center; gap: 8px;">
+                            <span>المنتجات النشطة والمعروضة</span>
+                            <span id="active-count-badge" class="count-pill active-pill">0</span>
+                            <span id="count" style="display:none;">0</span>
+                        </h2>
+                        <div class="admin-stats-bar">
+                            <span class="stat-tag total-tag">الإجمالي: <strong id="stat-total">0</strong></span>
+                            <span class="stat-tag active-tag">🟢 متوفر: <strong id="stat-active">0</strong></span>
+                            <span class="stat-tag sold-tag" onclick="openSoldSection()" style="cursor: pointer;" title="انقر لعرض المنتجات المباعة">🔴 مباع: <strong id="stat-sold">0</strong></span>
+                        </div>
+                    </div>
+                    <div class="search-filter-wrapper">
+                        <input type="text" id="admin-search-input" placeholder="🔍 ابحث بالاسم أو السعر أو القسم..." oninput="filterAdminProducts()">
+                    </div>
+                </div>
+
+                <!-- Active products list -->
                 <div id="product-list"></div>
+                <div id="empty-active-msg" class="empty-state-notice" style="display: none;">
+                    <span>📦</span>
+                    <p>لا توجد منتجات نشطة حالياً. أضف منتجاً جديداً أو أعد توفير المنتجات المباعة أدناه.</p>
+                </div>
+
+                <!-- Sold Products Dedicated Collapsible Section -->
+                <div class="sold-section-card" id="sold-section-wrapper">
+                    <button type="button" class="sold-accordion-header" id="toggle-sold-btn" onclick="toggleSoldSection()">
+                        <div class="sold-header-left">
+                            <span class="sold-indicator-dot"></span>
+                            <div>
+                                <span class="sold-title-text">المنتجات المباعة / غير المتوفرة</span>
+                                <small class="sold-subtitle-text">قسم مستقل للمنتجات المنتهية لتفادي الازدحام</small>
+                            </div>
+                        </div>
+                        <div class="sold-header-right">
+                            <span id="sold-count-badge" class="count-pill sold-pill">0 مباع</span>
+                            <span id="sold-chevron" class="accordion-chevron">▼</span>
+                        </div>
+                    </button>
+                    
+                    <div id="sold-accordion-content" class="sold-accordion-body" style="display: none;">
+                        <div class="sold-helper-tip">
+                            <span>💡</span>
+                            <span>المنتجات في هذا القسم مخفية عن المتجر كـ "غير متوفرة". لإعادة أي منتج للنشاط فوراً، اضغط على زر <strong>"🔄 إعادة توفير"</strong>.</span>
+                        </div>
+                        <div id="sold-product-list"></div>
+                        <div id="empty-sold-msg" class="empty-state-notice" style="display: none;">
+                            <span>🎉</span>
+                            <p>رائع! لا توجد منتجات مباعة أو منتهية حالياً. جميع منتجاتك متوفرة في القائمة النشطة.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
 
@@ -635,10 +972,74 @@
             renderList();
         };
 
+        let isSoldAccordionOpen = false;
+        let adminSearchQuery = '';
+
+        window.toggleSoldSection = function() {
+            isSoldAccordionOpen = !isSoldAccordionOpen;
+            const body = document.getElementById('sold-accordion-content');
+            const chevron = document.getElementById('sold-chevron');
+            if (body) body.style.display = isSoldAccordionOpen ? 'block' : 'none';
+            if (chevron) chevron.style.transform = isSoldAccordionOpen ? 'rotate(180deg)' : 'rotate(0deg)';
+        };
+
+        window.openSoldSection = function() {
+            if (!isSoldAccordionOpen) toggleSoldSection();
+            const section = document.getElementById('sold-section-wrapper');
+            if (section) section.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        };
+
+        window.filterAdminProducts = function() {
+            const input = document.getElementById('admin-search-input');
+            adminSearchQuery = input ? input.value.trim().toLowerCase() : '';
+            renderList();
+        };
+
+        function renderProductItemHtml(p, index, isSoldOut) {
+            const qty = p.quantity !== undefined ? Number(p.quantity) : 1;
+            const catObj = localCategories.find(c => c.id === p.category);
+            const catName = catObj ? catObj.name : p.category;
+            
+            return `
+            <div class="product-item" ${isSoldOut ? '' : `draggable="true" data-index="${index}"`} data-id="${p.id}" style="${isSoldOut ? 'border-right: 4px solid #ef4444; opacity: 0.88;' : 'border-right: 4px solid #10b981;'}">
+                <img src="${p.image}" alt="" style="${isSoldOut ? 'filter: grayscale(80%);' : ''}">
+                <div class="product-info" style="flex: 1;">
+                    <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
+                        <strong>${p.title}</strong>
+                        ${p.isDemo ? '<span style="background: #f3f4f6; color: #6b7280; padding: 2px 6px; border-radius: 4px; font-size: 0.7rem;">تجريبي</span>' : ''}
+                        <span style="background: rgba(37, 99, 235, 0.08); color: var(--primary); padding: 2px 6px; border-radius: 4px; font-size: 0.7rem;">${catName}</span>
+                    </div>
+                    <small style="display: block; margin-top: 3px; opacity: 0.85;">${p.price} ${p.currency || 'د.ع'} ${p.originalPrice ? `(كان: ${p.originalPrice})` : ''} | <strong>الترتيب: ${p.sortOrder || 1}</strong></small>
+                    
+                    <div style="margin-top: 8px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                        ${isSoldOut
+                            ? `<span style="background:#fee2e2; color:#b91c1c; padding:3px 8px; border-radius:6px; font-size:0.75rem; font-weight:bold; display:inline-flex; align-items:center; gap:4px;">🔴 نفدت الكمية (0)</span>`
+                            : `<span style="background:#dcfce7; color:#15803d; padding:3px 8px; border-radius:6px; font-size:0.75rem; font-weight:bold; display:inline-flex; align-items:center; gap:4px;">🟢 متوفر (${qty} قطع)</span>`
+                        }
+
+                        <!-- Quick Stock Counter Controls -->
+                        <div style="display:inline-flex; align-items:center; gap:2px; background:var(--bg); border-radius:6px; padding:2px 5px; border:1px solid var(--border);">
+                            <button type="button" onclick="adjustQuantity(${p.id}, -1)" title="تقليل الكمية بواحد" style="border:none; background:var(--border); color:var(--text); border-radius:4px; width:22px; height:22px; cursor:pointer; font-weight:bold; font-size:0.9rem; line-height:1; display:flex; align-items:center; justify-content:center;">−</button>
+                            <span style="font-size:0.82rem; font-weight:bold; min-width:24px; text-align:center;">${qty}</span>
+                            <button type="button" onclick="adjustQuantity(${p.id}, 1)" title="زيادة الكمية بواحد" style="border:none; background:var(--border); color:var(--text); border-radius:4px; width:22px; height:22px; cursor:pointer; font-weight:bold; font-size:0.9rem; line-height:1; display:flex; align-items:center; justify-content:center;">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="actions" style="display: flex; flex-direction: column; gap: 6px; min-width: 115px;">
+                    <button type="button" onclick="toggleSoldOut(${p.id})" class="${isSoldOut ? 'btn-restore-stock' : 'btn-mark-sold'}">
+                        ${isSoldOut ? '🔄 إعادة توفير (1)' : '🛑 تحديد كمباع'}
+                    </button>
+                    <div style="display: flex; gap: 4px; width: 100%;">
+                        <button class="btn-edit" onclick="editProduct(${p.id})" style="flex:1;">تعديل</button>
+                        <button class="btn-delete" onclick="deleteProduct(${p.id})" style="flex:1;">حذف</button>
+                    </div>
+                </div>
+            </div>
+            `;
+        }
+
         // Render List
         function renderList() {
-            countSpan.textContent = localProducts.length;
-            
             // Sort by sortOrder (asc) then by id (desc - newest first)
             localProducts.sort((a, b) => {
                 const orderA = a.sortOrder || 1;
@@ -647,46 +1048,65 @@
                 return b.id - a.id;
             });
 
-            productList.innerHTML = localProducts.map((p, index) => {
+            const activeProducts = [];
+            const soldProducts = [];
+
+            localProducts.forEach(p => {
                 const qty = p.quantity !== undefined ? Number(p.quantity) : 1;
                 const isSoldOut = p.isSoldOut === true || qty <= 0;
+                if (isSoldOut) {
+                    soldProducts.push(p);
+                } else {
+                    activeProducts.push(p);
+                }
+            });
 
-                return `
-                <div class="product-item" draggable="true" data-index="${index}" data-id="${p.id}" style="${isSoldOut ? 'border-right: 4px solid #ef4444; opacity: 0.9;' : 'border-right: 4px solid #10b981;'}">
-                    <img src="${p.image}" alt="" style="${isSoldOut ? 'filter: grayscale(80%);' : ''}">
-                    <div class="product-info" style="flex: 1;">
-                        <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-                            <strong>${p.title}</strong>
-                            ${p.isDemo ? '<span style="color: #6b7280; font-size: 0.7rem;">(تجريبي)</span>' : ''}
-                        </div>
-                        <small>${p.price} ${p.currency || 'د.ع'} ${p.originalPrice ? `(كان: ${p.originalPrice})` : ''} | <strong>الترتيب: ${p.sortOrder || 1}</strong></small>
-                        
-                        <div style="margin-top: 8px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-                            ${isSoldOut
-                                ? `<span style="background:#fee2e2; color:#b91c1c; padding:3px 8px; border-radius:6px; font-size:0.75rem; font-weight:bold; display:inline-flex; align-items:center; gap:4px;">🔴 نفدت الكمية (0)</span>`
-                                : `<span style="background:#dcfce7; color:#15803d; padding:3px 8px; border-radius:6px; font-size:0.75rem; font-weight:bold; display:inline-flex; align-items:center; gap:4px;">🟢 متوفر (${qty} قطع)</span>`
-                            }
+            if (countSpan) countSpan.textContent = localProducts.length;
+            const totalEl = document.getElementById('stat-total');
+            const activeEl = document.getElementById('stat-active');
+            const soldEl = document.getElementById('stat-sold');
+            const activeBadge = document.getElementById('active-count-badge');
+            const soldBadge = document.getElementById('sold-count-badge');
 
-                            <!-- Quick Stock Counter Controls -->
-                            <div style="display:inline-flex; align-items:center; gap:2px; background:#f3f4f6; border-radius:6px; padding:2px 5px; border:1px solid #e5e7eb;">
-                                <button type="button" onclick="adjustQuantity(${p.id}, -1)" title="تقليل الكمية بواحد" style="border:none; background:#e5e7eb; border-radius:4px; width:22px; height:22px; cursor:pointer; font-weight:bold; font-size:0.9rem; line-height:1; display:flex; align-items:center; justify-content:center;">−</button>
-                                <span style="font-size:0.82rem; font-weight:bold; min-width:24px; text-align:center;">${qty}</span>
-                                <button type="button" onclick="adjustQuantity(${p.id}, 1)" title="زيادة الكمية بواحد" style="border:none; background:#e5e7eb; border-radius:4px; width:22px; height:22px; cursor:pointer; font-weight:bold; font-size:0.9rem; line-height:1; display:flex; align-items:center; justify-content:center;">+</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="actions" style="display: flex; flex-direction: column; gap: 6px; min-width: 110px;">
-                        <button type="button" onclick="toggleSoldOut(${p.id})" style="background:${isSoldOut ? '#10b981' : '#f59e0b'}; color:white; padding:5px 8px; border:none; border-radius:6px; font-size:0.75rem; cursor:pointer; font-weight:bold; width:100%;">
-                            ${isSoldOut ? '🔄 إعادة توفير (1)' : '🛑 تحديد كمباع'}
-                        </button>
-                        <div style="display: flex; gap: 4px; width: 100%;">
-                            <button class="btn-edit" onclick="editProduct(${p.id})" style="flex:1;">تعديل</button>
-                            <button class="btn-delete" onclick="deleteProduct(${p.id})" style="flex:1;">حذف</button>
-                        </div>
-                    </div>
-                </div>
-                `;
-            }).join('');
+            if (totalEl) totalEl.textContent = localProducts.length;
+            if (activeEl) activeEl.textContent = activeProducts.length;
+            if (soldEl) soldEl.textContent = soldProducts.length;
+            if (activeBadge) activeBadge.textContent = activeProducts.length;
+            if (soldBadge) soldBadge.textContent = `${soldProducts.length} مباع`;
+
+            const filterFn = (p) => {
+                if (!adminSearchQuery) return true;
+                const catObj = localCategories.find(c => c.id === p.category);
+                const catName = catObj ? catObj.name : '';
+                return (p.title && p.title.toLowerCase().includes(adminSearchQuery)) ||
+                       (p.price && String(p.price).includes(adminSearchQuery)) ||
+                       (catName && catName.toLowerCase().includes(adminSearchQuery)) ||
+                       (p.description && p.description.toLowerCase().includes(adminSearchQuery));
+            };
+
+            const filteredActive = activeProducts.filter(filterFn);
+            const filteredSold = soldProducts.filter(filterFn);
+
+            const emptyActive = document.getElementById('empty-active-msg');
+            if (filteredActive.length === 0) {
+                productList.innerHTML = '';
+                if (emptyActive) emptyActive.style.display = 'flex';
+            } else {
+                if (emptyActive) emptyActive.style.display = 'none';
+                productList.innerHTML = filteredActive.map((p, index) => renderProductItemHtml(p, index, false)).join('');
+            }
+
+            const soldListEl = document.getElementById('sold-product-list');
+            const emptySold = document.getElementById('empty-sold-msg');
+            if (soldListEl) {
+                if (filteredSold.length === 0) {
+                    soldListEl.innerHTML = '';
+                    if (emptySold) emptySold.style.display = 'flex';
+                } else {
+                    if (emptySold) emptySold.style.display = 'none';
+                    soldListEl.innerHTML = filteredSold.map((p, index) => renderProductItemHtml(p, index, true)).join('');
+                }
+            }
 
             setupDragAndDrop();
         }
