@@ -26,6 +26,10 @@ const categories = [
     {
         "id": "collectibles",
         "name": "مقتنيات وهوايات"
+    },
+    {
+        "id": "cars",
+        "name": "سيارات"
     }
 ];
 

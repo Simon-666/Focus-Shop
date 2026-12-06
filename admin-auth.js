@@ -615,14 +615,14 @@
                     if (pwd) pwd.focus();
                 }, 100);
             } else {
-                // Always show Password-Only Login Form on new devices (e.g. mobile)
-                loginForm.style.display = 'block';
-                setupForm.style.display = 'none';
-                boxTitle.textContent = 'لوحة تحكم المتجر (محمية)';
-                boxDesc.textContent = 'أدخل كلمة مرور المشرف للدخول وإدارة المنتجات والمقالات.';
+                // Show Initial Setup Form
+                loginForm.style.display = 'none';
+                setupForm.style.display = 'block';
+                boxTitle.textContent = 'تهيئة لوحة التحكم والربط المباشر بـ GitHub';
+                boxDesc.textContent = 'قم بإعداد الربط السحابي لمرة واحدة لتتمكن من التعديل مباشرة دون رفع ملفات يدوياً.';
                 setTimeout(() => {
-                    const pwd = document.getElementById('auth-password');
-                    if (pwd) pwd.focus();
+                    const ownerInput = document.getElementById('auth-repo-owner');
+                    if (ownerInput) ownerInput.focus();
                 }, 100);
             }
         },
@@ -641,17 +641,10 @@
 
             try {
                 const vaultData = localStorage.getItem(VAULT_STORAGE_KEY);
-                let config;
-                if (vaultData) {
-                    const decryptedText = await CryptoEngine.decrypt(vaultData, password);
-                    config = JSON.parse(decryptedText);
-                } else {
-                    // Password-only login on new devices (e.g. mobile) without requiring GitHub API setup again
-                    if (password.length < 4) {
-                        throw new Error('كلمة المرور غير صحيحة.');
-                    }
-                    config = { mode: 'local', owner: '', repo: '', branch: 'main', token: '' };
-                }
+                if (!vaultData) throw new Error('لا توجد إعدادات محفوظة.');
+
+                const decryptedText = await CryptoEngine.decrypt(vaultData, password);
+                const config = JSON.parse(decryptedText);
 
                 activeConfig = config;
                 sessionStorage.setItem(SESSION_KEY, JSON.stringify(config));

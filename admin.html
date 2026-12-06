@@ -897,6 +897,14 @@
             
             if (savedCats) {
                 localCategories = JSON.parse(savedCats);
+                // Merge any new categories added in products.js
+                if (typeof categories !== 'undefined' && Array.isArray(categories)) {
+                    categories.forEach(cat => {
+                        if (!localCategories.some(c => c.id === cat.id)) {
+                            localCategories.push(cat);
+                        }
+                    });
+                }
             } else {
                 localCategories = [...categories];
             }
